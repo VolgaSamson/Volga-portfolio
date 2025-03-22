@@ -46,7 +46,11 @@ export class ProfileService {
       title: 'Distributed File System',
       role: 'Frontend Developer',
       desc: 'Full-stack file storage application offers a comprehensive solution for organizations to manage and store their files efficiently. It includes features such as secure file uploads, advanced file management, and role-based authorization, ensuring that only authorized users can access specific files',
+<<<<<<< HEAD
       imgUrl: 'assets/images/z10.gif',
+=======
+      imgUrl: 'assets/images/z8.gif',
+>>>>>>> 6fd6359 (updated-experience-details)
       tech: 'NextJs',
       LiveDemo:"https://file-drive-ashy.vercel.app/"
     },
@@ -169,6 +173,44 @@ Completed my Secondary school with 95%.`
     }
   ];
   exprienceData: any = [
+<<<<<<< HEAD
+=======
+    {
+      id: 1,
+      company: 'Nuvento',
+      location: 'Kerala, India',
+      timeline: 'Feb 2024 - Aug 2024 ',
+      role: 'FRONTEND DEVELOPER',
+      work: `Technologies : React , Nodejs .
+
+Developed responsive user interfaces for airline client (Air India) applications using React.js . 
+
+Implemented interactive maps and geolocation features to enhance user experience and navigation within airline booking systems .
+
+Managed language localization using i18n frameworks to support multilingual content for global airline client applications .
+
+Automated unit tests for React components, Redux actions, and utility functions, achieving 95%+ code coverage and identifying critical bugs early in the development cycle 
+
+
+
+  `
+    },
+    
+    {
+      id: 2,
+      company: 'Lyve Global',
+      location: 'Abudhabi, UAE',
+      timeline: 'Sep 2023 - Nov 2023',
+      role: 'SOFWARE ENGINEER (FULL STACK DEVELOPER)',
+      work: `Technologies : React , Nodejs , MongoDB .
+
+Collaborated with cross-functional teams to design, develop, and deliver robust web applications using Node.js, TypeScript, and React . 
+
+Integrated POS from customer system to our product Radyes by building and maintaining APIs and backend services using advanced concepts in Node.js, TypeScript, and Javascript 
+
+  `
+    },
+>>>>>>> 6fd6359 (updated-experience-details)
     {
       id: 1,
       company: 'EY',
